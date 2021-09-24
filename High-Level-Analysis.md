@@ -1,6 +1,13 @@
 # High-Level Context Diagram
-Attach some diagram here
+_Attach some diagram here_
 
 # User Personas
 
 ## User
+In our program, users are...
+
+## User - Business Owners
+blah blah...
+
+## Administrator
+blah blah...
