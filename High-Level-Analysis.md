@@ -15,8 +15,10 @@ Talk about admins...
 # Epics
 ## Account Registration & Management - User & Bathroom Owners
 Brief explanation of the feature or what user can to do
+* As a User, I Want ... so I can ...
 
 ## Search and Browse bathrooms - User
+* As a User, I Want ... so I can ...
 
 ## Rate and Review bathrooms - User
 
