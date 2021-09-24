@@ -6,8 +6,22 @@ _Attach some diagram here_
 ## User
 In our program, users are...
 
-## User - Business Owners
-blah blah...
+## User - Bathroom Owners
+Talk about business owners...
 
 ## Administrator
-blah blah...
+Talk about admins...
+
+# Epics
+## Account Registration & Management - User & Bathroom Owners
+Brief explanation of the feature or what user can to do
+
+## Search and Browse bathrooms - User
+
+## Rate and Review bathrooms - User
+
+## Claim a Bathroom - User & Administrator
+
+## User Management - Administrator
+
+## Moderate User Posts - Administrator
