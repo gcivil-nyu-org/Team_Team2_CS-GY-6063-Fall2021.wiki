@@ -1,6 +1,5 @@
 # High-Level Context Diagram
-Skeletal Diagram
-![](https://github.com/gcivil-nyu-org/Team_Team2_CS-GY-6063-Fall2021/blob/develop/Wiki_Images/High-Level%20Context%20Diagram%20v0.png)
+![](https://github.com/gcivil-nyu-org/Team_Team2_CS-GY-6063-Fall2021/blob/develop/Wiki_Images/High-Level%20Context%20Diagram%20v1.0.png)
 
 # User Personas
 
