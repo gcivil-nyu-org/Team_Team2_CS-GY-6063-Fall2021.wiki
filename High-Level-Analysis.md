@@ -17,33 +17,40 @@ As per users and business owners feedback/ complaints, the Administrator needs t
 
 # Epics
 ## Account Registration & Management - User & Bathroom Owner
-Brief explanation of the feature or what user can to do
-* As a user, I want to ... so I can ...
-* As a user, I want to ... so I can ...
+Users and restaurants can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created.
+* As a user, I want to be able to create, modify, and delete my account profile.
+* As a user, I want to be able to create an account by providing an email, username and password.
+* As a user, I want to be able to log into my account using my username and password.
+* As a user, I want to be able to reset my account via email if I forget my password or username.
+* As a user, I want to submit supporting documentation to verify my physical disability so that my reviews have credibility and trust within the disabled community.
 
-Brief explanation of the feature or what bathroom owner can to do
-* As a bathroom owners, I want to ... so I can ...
 
-## Search and Browse Bathrooms - User
-Brief explanation of the feature or what user can to do
-* As a user, I want to ... so I can ...
+By claiming the restroom owned by a business, the restaurant will be able to edit the description, upload photos, add the checklists of accessible facilities and other features, and update important information such as operating hours and phone numbers.
+* As a business owner, I want to sign up for a business account by providing a business email, business name and password.
+* As a business owner, I want to log into my account using the business name and password.
+* As a business owner, I want to reset my account via email if I forget the password.
+* As a business owner, I want to customize the restroom view, including edit description and upload photos.
+* As a business owner, I want to update the business profile such as the business name, location, business hours, and phone numbers.
+* As a business owner, I want to add the accessibility and feature checklists.
 
-## Rate and Review Bathrooms - User
-Brief explanation of the feature or what user can to do
-* As a user, I want to ... so I can ...
-* As a user, I want to ... so I can ...
 
-## Upload Photos - User & Bathroom Owner
-Brief explanation of the feature or what user can to do
-* As a user, I want to ... so I can ...
+## Search and Browse Restrooms - User
+The user should be able to search for nearby restrooms based on address, the distance, cleanliness and features including but not limited to diaper changing table, accessible facilities, and so on. Also the user should be able to browse the detail information of the search results.
+* As a user, I want to be able to find all the restrooms within a certain radius of a given address.
+* As a user, I want to know what amenities are available within a given restroom.
+* As a user, I want to know how clean a given restroom typically is.
 
-Brief explanation of the feature or what bathroom owner can to do
-* As a bathroom owner, I want ... so I can ...
+## Rate and Review Restrooms - User
+The users can not only just search and browse, they can also update these information or sharing their feedback to help other users getting more helpful and accurate information.
+* As a user, I want to be able to help the user community by providing my own photographs, ratings, and descriptions of currently listed restrooms.
+* As a user, I want to be able to help the user community by adding new restrooms to the database and removing those that no longer exist.
 
-## Claim a Bathroom - Bathroom Owner
-Brief explanation of the feature or what bathroom owner can to do
-* As a bathroom owner, I want ... so I can ...
-* As a bathroom owner, I want ... so I can ...
+## Claim & Manage Property - Business Owner
+The business owners are the service providers, and they should be able to claim their property and to some extend manage the information and react to the user feedback.
+* As a business owner, I want to be able to questions posted by the user
+* As a business owner, I want to be able to report abusive user to the administrator
+* As a business owner, I want to be able to choose image and write description to represent my business
+
 
 ## User Management - Administrator
 Brief explanation of the feature or what administrator can to do
