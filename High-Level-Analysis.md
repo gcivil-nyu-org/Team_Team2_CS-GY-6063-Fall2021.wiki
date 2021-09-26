@@ -47,6 +47,7 @@ The users can not only just search and browse, they can also update these inform
 
 ## Claim & Manage Property - Business Owners
 The business owners are the service providers, and they should be able to claim their property and to some extend manage the information and react to the user feedback.
+* As a business owner, I want to be able to report inaccurate or inappropriate comments by the user
 * As a business owner, I want to be able to questions posted by the user
 * As a business owner, I want to be able to report abusive user to the administrator
 * As a business owner, I want to be able to choose image and write description to represent my business
