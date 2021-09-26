@@ -7,16 +7,16 @@
 Our app’s core users are those who suffer from restroom insecurity. Due to medical issues, disabilities, and other concerns, these people are reluctant to venture anywhere without assurance that a restroom will be readily available. Our app allows these users to make sure that clean, properly outfitted restrooms will be available near wherever they’re traveling. They can photograph, describe, and rate existing restrooms in the database, and they can propose additions and deletions.
 
 ## Business Owners
-The business owners are those who want to maintain their business image and reputation on our app. Because each business/restroom is open for the users to post comments and questions, the business owners naturally want to have the ability to reply to questions and delete unfriendly or inaccurate comments.  In order to promote their business, the business owner would also like to promote their business to encourage people to visit their store by posting special discount info or coupons in the promotion section. Lastly, the business owner would like to have a way to communicate with the administrators to report abusive users. 
+The business owners are those who want to maintain their business image and reputation on our app. Because each business/restroom is open for the users to post comments and questions, the business owners naturally want to have the ability to reply to questions and delete unfriendly or inaccurate comments.  In order to promote their business, the business owners would also like to promote their business to encourage people to visit their store by posting special discount info or coupons in the promotion section. Lastly, the business owners would like to have a way to communicate with the administrators to report abusive users. 
 
 ## Administrator
-An administrator has to verify user and business owner details like email address, restaurant address and business license number. Administrator continuously needs to moderate the comments and post by deleting inappropriate comments/posts.
+An administrator has to verify user and business owners identification details like email address, restaurant address and/or business license number. Administrators are responsible for continuously responding to users' and business owners' reports.
 
 As per users and business owners feedback/ complaints, the Administrator needs to take appropriate action. If someone is continually publishing spam to your Page by leaving abusive comments and/or posts, the admin can use one of the several ways to prevent them from seeing or engaging with your Page entirely. Also the administrator can pin certain posts that answer specific questions or comments around a specific topic.
 
 
 # Epics
-## Account Registration & Management - User & Bathroom Owner
+## Account Registration & Management - User & Business Owners
 Users and restaurants can register on our website by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created.
 * As a user, I want to be able to create, modify, and delete my account profile.
 * As a user, I want to be able to create an account by providing an email, username and password.
@@ -45,19 +45,23 @@ The users can not only just search and browse, they can also update these inform
 * As a user, I want to be able to help the user community by providing my own photographs, ratings, and descriptions of currently listed restrooms.
 * As a user, I want to be able to help the user community by adding new restrooms to the database and removing those that no longer exist.
 
-## Claim & Manage Property - Business Owner
+## Claim & Manage Property - Business Owners
 The business owners are the service providers, and they should be able to claim their property and to some extend manage the information and react to the user feedback.
 * As a business owner, I want to be able to questions posted by the user
 * As a business owner, I want to be able to report abusive user to the administrator
 * As a business owner, I want to be able to choose image and write description to represent my business
 
+## Promote Business - Business Owners
+We want to create this app not only to help user find the restrooms they need, but also to help local businesses attract more potential customers by adding featured/on-sale product information, etc.
+* As a business owner, I want to be able to promote my business
+* As a business owner, I want to be able to provide discount information or provide special coupon to attract customers in the promotion section
 
 ## User Management - Administrator
-Brief explanation of the feature or what administrator can to do
-* As a administrator, I want to ... so I can ...
-* As a administrator, I want to ... so I can ...
+* As an administrator, I should verify account details like email of users and email, address of business owners, and business license number..
+* As an administrator, I should be updated with comments, posts or images that the users have reported.
+* As an administrator, I will take appropriate action based on users and business owner feedback/ complaints, posts and photos.
 
 ## Moderate User Posts & Photos - Administrator
-Brief explanation of the feature or what administrator can to do
-* As a administrator, I want to ... so I can ...
-* As a administrator, I want to ... so I can ...
+* As an administrator, if someone is continually publishing spam to any page by leaving abusive comments and/or posts, the admin can use one of the several ways to prevent them from seeing or engaging with the page entirely. 
+* As an administrator, I should verify any photos uploaded by users and business owners before publishing them on the website.
+* As an administrator, I should be able to pin certain posts that answer specific questions or comments around a specific topic.
