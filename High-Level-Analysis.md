@@ -60,11 +60,11 @@ We want to create this app not only to help user find the restrooms they need, b
 ## User Management - Administrator
 * As an administrator, I should verify account details like email of users and email, address of business owners, and business license number..
 * As an administrator, I should be updated with comments, posts or images that the users and business owners have reported.
-* As an administrator, I will take appropriate action based on users and business owner feedback/ complaints, posts and photos.
+* As an administrator, if someone is continually publishing spam to any page by leaving abusive comments and/or posts, the admin can use one of the several ways to prevent them from seeing or engaging with the page entirely.
 * As an administrator, I want to stop users from abusing the database.
 
 
 ## Moderate User Posts & Photos - Administrator
-* As an administrator, if someone is continually publishing spam to any page by leaving abusive comments and/or posts, the admin can use one of the several ways to prevent them from seeing or engaging with the page entirely. 
-* As an administrator, I should verify any photos uploaded by users and business owners before publishing them on the website.
+ * As an administrator, I should verify any photos uploaded by users and business owners before publishing them on the website.
 * As an administrator, I should be able to pin certain posts that answer specific questions or comments around a specific topic.
+* As an administrator, I will take appropriate action based on users and business owner feedback/ complaints, posts and photos.
