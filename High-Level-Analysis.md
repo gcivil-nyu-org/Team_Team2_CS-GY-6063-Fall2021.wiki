@@ -59,7 +59,7 @@ We want to create this app not only to help user find the restrooms they need, b
 
 ## User Management - Administrator
 * As an administrator, I should verify account details like email of users and email, address of business owners, and business license number..
-* As an administrator, I should be updated with comments, posts or images that the users have reported.
+* As an administrator, I should be updated with comments, posts or images that the users and business owners have reported.
 * As an administrator, I will take appropriate action based on users and business owner feedback/ complaints, posts and photos.
 * As an administrator, I want to stop users from abusing the database.
 
