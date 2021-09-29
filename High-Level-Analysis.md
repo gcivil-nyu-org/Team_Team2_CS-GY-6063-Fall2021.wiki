@@ -68,3 +68,9 @@ We want to create this app not only to help user find the restrooms they need, b
  * As an administrator, I should verify any photos uploaded by users and business owners before publishing them on the website.
 * As an administrator, I should be able to pin certain posts that answer specific questions or comments around a specific topic.
 * As an administrator, I will take appropriate action based on users and business owner feedback/ complaints, posts and photos.
+
+## List Public Restrooms - NYC Open Data
+* As a free data source, NYC Open Data provides various public restroom locations through lists of libraries and park facilities.
+
+## List Private Restrooms - NYC Open Data
+* As a free data source, NYC Open Data provides various private restroom locations through its list of restaurant inspections.
