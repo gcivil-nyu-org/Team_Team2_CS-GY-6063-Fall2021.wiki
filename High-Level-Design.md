@@ -1,6 +1,6 @@
 # High Level Diagram
 ## Deployment Diagram
-![](Wiki_Images/Deploymentdiagram1.jpg)
+![](https://github.com/gcivil-nyu-org/Team_Team2_CS-GY-6063-Fall2021/blob/develop/Wiki_Images/Deploymentdiagram1.jpg)
 
 ## Search & Browse Restrooms
 
