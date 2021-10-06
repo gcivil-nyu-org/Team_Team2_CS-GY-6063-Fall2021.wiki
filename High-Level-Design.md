@@ -1,4 +1,4 @@
 # High Level Diagram
 ## Search & Browse Restrooms
 
-![](Wiki_Images/Sequence Diagram for Search and Browse Restrooms.jpeg)
+![](https://github.com/gcivil-nyu-org/Team_Team2_CS-GY-6063-Fall2021/blob/develop/Wiki_Images/Sequence%20Diagram%20for%20Search%20and%20Browse%20Restrooms.jpeg)
