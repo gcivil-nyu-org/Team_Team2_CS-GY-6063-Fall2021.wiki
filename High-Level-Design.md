@@ -1,5 +1,6 @@
 # High Level Diagram
 ## Deployment Diagram
+![](Wiki_Images/Deployment diagram1.JPG)
 
 ## Search & Browse Restrooms
 
