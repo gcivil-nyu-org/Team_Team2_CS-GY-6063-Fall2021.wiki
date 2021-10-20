@@ -27,8 +27,8 @@
 * Overestimated our ability and wasn't able to implement rating functionality this week.
 * Not asking for help earlier.
 * We should've tried deploying earlier, continuous deploying - instead of deploying at the end.
-* Learning curve on using git as a team (branches, pull requests, reviews)
+* Learning curve on using git as a team (branches, pull requests, reviews).
 
 ### 3. How can we improve
-* Live peer programing on zoom - walk through together
-* Adding comments to the code for the readability for maintenance
+* Live peer programing on zoom - walk through together.
+* Adding comments to the code for the readability for maintenance.
