@@ -32,3 +32,14 @@
 ### 3. How can we improve
 * Live peer programing on zoom - walk through together.
 * Adding comments to the code for the readability for maintenance.
+
+## Sprint 6 Team retrospective report
+
+### 1. What went well?
+* 
+
+### 2. What did not go well?
+* 
+
+### 3. How can we improve
+* 
