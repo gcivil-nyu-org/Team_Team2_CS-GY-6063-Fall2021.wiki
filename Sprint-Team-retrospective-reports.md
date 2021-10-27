@@ -40,7 +40,7 @@
 * Effective distribution of the workload
 
 ### 2. What did not go well?
-* 
+* Estimating
 
 ### 3. How can we improve
 * 
