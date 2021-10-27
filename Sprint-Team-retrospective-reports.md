@@ -36,7 +36,8 @@
 ## Sprint 6 Team retrospective report
 
 ### 1. What went well?
-* 
+* Timely communication on Slack
+* Effective distribution of the workload
 
 ### 2. What did not go well?
 * 
