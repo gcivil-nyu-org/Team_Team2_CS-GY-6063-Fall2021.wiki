@@ -7,12 +7,12 @@
 
 ### 2. What did not go well?
 * Estimating
-* Limited time for live peer programming
-* Fewer opportunities for task rotation
+* Limited opportunities for live peer programming, task rotation
+* Scrum meetings are still a little long
 
 ### 3. How can we improve
-* Incremental, predictable changes
-* More knowledge sharing
+* Incremental, predictable product changes
+* More asynchronous knowledge sharing
 
 
 
