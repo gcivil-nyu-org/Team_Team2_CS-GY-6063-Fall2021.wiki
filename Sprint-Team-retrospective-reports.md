@@ -1,17 +1,20 @@
 ## Sprint 7 Team retrospective report
 
 ### 1. What went well?
-* 
+* We completed our sprint goals. 
+* We did debugging and peer programming on zoom together
+* Effective distribution of the workload.
 
 ### 2. What did not go well?
-* 
+* Proper migrations were not applied on Heroku. We have to reset database on Heroku and redeploy everything on Heroku.
+* Some in our team have to get ourselves familiarize with writing unit test. Thus it slowed our pace of creating pull request and pushing changes to development branch.
 
 ### 3. How can we improve
-* 
+* We will be resolving the migration issues and streamline deployment process.
+* We will be doing more peer-programming, to make team members more comfortable in handling assigned task.
 
 
 ## Sprint 6 Team retrospective report
-
 ### 1. What went well?
 * Met our ambitious goals
 * Timely communication on Slack
