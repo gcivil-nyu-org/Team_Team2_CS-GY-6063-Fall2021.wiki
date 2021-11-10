@@ -1,6 +1,7 @@
 ## Sprint 8 Team retrospective report
 
 ### 1. What went well?
+* No more urgent deployment issues
 * We completed our sprint goals. 
 * We did debugging and peer programming on zoom together
 * Effective distribution of the workload.
