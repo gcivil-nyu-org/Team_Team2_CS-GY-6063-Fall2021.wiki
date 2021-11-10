@@ -4,13 +4,13 @@
 * No more urgent deployment issues
 * We completed our sprint goals. 
 * We did debugging and peer programming on zoom together
-* Effective distribution of the workload.
+* fairly good distribution of the workload.
 
 ### 2. What did not go well?
-* 
+* Some members feel that coding in Django is not their strongest side and they want to improve
 
 ### 3. How can we improve
-* everything is good
+* Optimize assignment. Everyone has a strong side and weak side. Beside coding, there are a lot of other areas that requires thoughts and attention such as UI design.
 
 
 ## Sprint 7 Team retrospective report
