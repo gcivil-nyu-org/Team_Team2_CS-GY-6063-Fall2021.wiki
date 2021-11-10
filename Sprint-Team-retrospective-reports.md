@@ -11,6 +11,7 @@
 
 ### 3. How can we improve
 * Optimize assignment. Everyone has a strong side and weak side. Beside coding, there are a lot of other areas that requires thoughts and attention such as UI design.
+* Testing on local before creating PR
 
 
 ## Sprint 7 Team retrospective report
