@@ -1,3 +1,17 @@
+## Sprint 8 Team retrospective report
+
+### 1. What went well?
+* We completed our sprint goals. 
+* We did debugging and peer programming on zoom together
+* Effective distribution of the workload.
+
+### 2. What did not go well?
+* 
+
+### 3. How can we improve
+* everything is good
+
+
 ## Sprint 7 Team retrospective report
 
 ### 1. What went well?
