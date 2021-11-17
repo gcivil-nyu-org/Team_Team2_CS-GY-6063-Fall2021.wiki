@@ -1,3 +1,15 @@
+## Sprint 9 Team retrospective report
+
+### 1. What went well?
+* Brainstorming meeting & planning for upcoming features helped us move forward efficiently.
+
+### 2. What did not go well?
+* Underestimated the time for implementing UI.
+
+### 3. How can we improve
+* Having neat and clean UI, but it doesn't have to be fancy.
+
+
 ## Sprint 8 Team retrospective report
 
 ### 1. What went well?
