@@ -1,13 +1,15 @@
-## Sprint 11 Team retrospective report
+## Sprint 10 and 11 Team retrospective report
 
 ### 1. What went well?
-* 
+* Work is evenly distributed and well planed hence everyone got good break for Thanksgiving.
+* We got the good feedback from the testing party and were able to close important issues that has been reported.
+* Sprint document provided clarity to each individual on what task need to be performed and also helps in planning for future sprint.
+* Thorough PR reviews lead to good suggestions for doing certain things. 
 
 ### 2. What did not go well?
-* 
-
+* We faced arbitrary yelp search response for our location search sometimes and we had to spend time looking for solutions or workaround for this.
 ### 3. How can we improve
-* 
+* Continue working on the same pace. 
 
 ## Sprint 9 Team retrospective report
 
