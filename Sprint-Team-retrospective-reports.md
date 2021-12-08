@@ -1,3 +1,16 @@
+## Sprint 12 Team retrospective report
+
+### 1. What went well?
+* Work is evenly distributed and well planed 
+
+### 2. What did not go well?
+* Heroku is broken after update, couldn't deploy 
+
+### 3. How can we improve
+* Continue working on the same pace. 
+
+
+
 ## Sprint 10 and 11 Team retrospective report
 
 ### 1. What went well?
